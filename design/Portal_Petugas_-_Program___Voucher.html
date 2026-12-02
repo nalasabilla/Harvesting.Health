@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>Harvesting.Health — Portal Coach &amp; Petugas</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed-dim":"#ffb3b5","primary-fixed":"#d9eaa3","secondary":"#8b4c50","tertiary":"#8a4778","surface-bright":"#fbf9f5","on-background":"#1b1c1a","on-primary-fixed":"#161f00","on-tertiary":"#ffffff","surface-container-low":"#f5f3ef","on-tertiary-fixed":"#3a0130","on-primary-fixed-variant":"#3e4c16","tertiary-container":"#c67baf","on-surface-variant":"#46483c","inverse-on-surface":"#f2f0ed","surface-container-high":"#eae8e4","inverse-surface":"#30312e","error-container":"#ffdad6","secondary-container":"#ffafb1","surface-dim":"#dbdad6","outline-variant":"#c6c8b8","on-secondary-fixed":"#380b10","surface":"#fbf9f5","background":"#fbf9f5","on-secondary-container":"#7b3f42","on-tertiary-container":"#4e1442","inverse-primary":"#bdce89","on-tertiary-fixed-variant":"#6e305f","surface-container-highest":"#e4e2de","on-error-container":"#93000a","on-surface":"#1b1c1a","error":"#ba1a1a","on-primary-container":"#253000","on-error":"#ffffff","tertiary-fixed-dim":"#feade4","secondary-fixed":"#ffdada","surface-tint":"#56642b","outline":"#76786b","primary":"#56642b","on-secondary-fixed-variant":"#6f3539","on-primary":"#ffffff","tertiary-fixed":"#ffd7ef","on-secondary":"#ffffff","surface-container":"#efeeea","primary-fixed-dim":"#bdce89","surface-container-lowest":"#ffffff","surface-variant":"#e4e2de","primary-container":"#8a9a5b"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-lg":"1.25rem","space-xl":"2rem","space-md":"0.875rem","margin":"1rem","gutter-md":"1rem","space-xs":"0.25rem","gutter":"0.75rem","margin-md":"1.5rem"},"fontFamily":{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Bodoni Moda"],"label-sm":["Plus Jakarta Sans"],"display-lg":["Bodoni Moda"],"headline-lg":["Bodoni Moda"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"display-mobile":["Bodoni Moda"],"headline-md":["Bodoni Moda"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg":["26px",{"lineHeight":"32px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"display-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-space-xl px-space-lg"><div class="flex flex-col gap-space-xl"><div class="px-space-md flex items-center gap-gutter"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">spa</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-primary tracking-tight">Harvesting.Health</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Portal Petugas</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="ringkasan" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Ringkasan</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="klien-&amp;-konsultasi" href="#"><span class="material-symbols-outlined text-[20px]">diversity_1</span><span>Klien &amp; Konsultasi</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="review-jurnal" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Review Jurnal</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="moderasi-komunitas" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span>Moderasi Komunitas</span></a><a aria-current="page" class="flex items-center gap-gutter px-space-md py-space-md rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="program-&amp;-voucher" href="#"><span class="material-symbols-outlined text-[20px]">local_activity</span><span>Program &amp; Voucher</span></a></nav></div><div class="px-space-md py-space-md rounded-lg bg-surface-container flex items-center gap-gutter"><div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed"><span class="material-symbols-outlined text-[20px]">psychiatry</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate">Coach Nadira</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate">Wellness Specialist</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="w-full h-full px-space-xl flex items-center justify-between gap-gutter-md"><div class="relative w-80"><span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full bg-surface-container rounded-full pl-10 pr-space-md py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none" placeholder="Cari klien, jurnal, atau program..." type="search"/></div><div class="flex items-center gap-gutter-md"><button aria-label="Notifikasi" class="relative w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-xl"><div class="flex flex-col w-full gap-space-xl pb-space-xl">
+<!-- Editorial Page Header & Action Bar -->
+<section class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md pt-space-sm">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Portal Petugas • Program &amp; Voucher</span>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">Manajemen Program &amp; Voucher Denda</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Kelola tantangan kebiasaan sehat mingguan, pantau akumulasi saldo tabungan sehat, dan terbitkan voucher mitra Kebun Herbal.</p>
+</div>
+<div class="flex flex-wrap items-center gap-gutter">
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-md rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all active:scale-95" onclick="openModal('modal-voucher')" type="button">
+<span class="material-symbols-outlined text-[18px]">local_activity</span>
+<span>Terbitkan Voucher Baru</span>
+</button>
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-md rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:bg-primary-container hover:text-on-primary-container transition-all active:scale-95" onclick="openModal('modal-tantangan')" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>+ Buat Tantangan Baru</span>
+</button>
+</div>
+</section>
+<!-- Bento Summary Metrics -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+<!-- Metric 1 -->
+<div class="bg-surface-container-low rounded-lg p-space-lg flex items-center justify-between gap-gutter shadow-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Peserta Tantangan Aktif</span>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-primary">1.048</span>
+<span class="font-label-sm text-label-sm text-on-primary-fixed bg-primary-fixed px-space-sm py-0.5 rounded-full">+14% minggu ini</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">3 program aktif berjalan</span>
+</div>
+<div class="w-20 h-12 text-primary shrink-0">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 80 40">
+<path d="M2 34 Q 18 28, 28 22 T 52 16 T 78 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<circle cx="78" cy="6" fill="currentColor" r="3.5"></circle>
+</svg>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-secondary-fixed rounded-lg p-space-lg flex items-center justify-between gap-gutter shadow-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant uppercase tracking-wider">Saldo Tabungan Sehat &amp; Denda</span>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-secondary-fixed">Rp 14.850.000</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-secondary-fixed-variant truncate">Siap dikonversi ke voucher herbal</span>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest/70 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">savings</span>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-low rounded-lg p-space-lg flex items-center justify-between gap-gutter shadow-sm">
+<div class="flex flex-col gap-space-xs min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Penukaran Voucher Mitra</span>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-tertiary">84%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">126 / 150 voucher</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Kebun Herbal &amp; Apotek Organik</span>
+</div>
+<div class="w-12 h-12 text-tertiary shrink-0 relative flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-opacity="0.18" stroke-width="3.5"></circle>
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-dasharray="94.2" stroke-dashoffset="15" stroke-linecap="round" stroke-width="3.5"></circle>
+</svg>
+<span class="material-symbols-outlined text-[16px] absolute">eco</span>
+</div>
+</div>
+</section>
+<!-- BAGIAN 1: Manajemen Tantangan Mingguan -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter">
+<div class="flex items-center gap-gutter">
+<span class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md flex items-center justify-center">01</span>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Manajemen Tantangan Mingguan</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pantau partisipasi dan progres rata-rata klien pada setiap program.</p>
+</div>
+</div>
+<!-- Filter Pills -->
+<div class="flex items-center gap-space-xs bg-surface-container p-1 rounded-full self-start sm:self-auto" id="challenge-filters">
+<button class="filter-btn px-space-md py-space-xs rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-on-surface shadow-sm transition-all" data-filter="all" type="button">Semua</button>
+<button class="filter-btn px-space-md py-space-xs rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="aktif" type="button">Aktif</button>
+<button class="filter-btn px-space-md py-space-xs rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="selesai" type="button">Selesai</button>
+</div>
+</div>
+<!-- Challenge Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md" id="challenges-grid">
+<!-- Card 1: 7 Hari Hidrasi Teratur (Required) -->
+<article class="challenge-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm hover:shadow-md transition-all flex flex-col gap-space-md" data-status="aktif">
+<div class="relative w-full h-44 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A serene botanical lifestyle photograph of a clear glass carafe filled with infused water, fresh mint leaves, and lemon slices resting on a warm linen tablecloth bathed in soft morning sunlight, sage green and cream tones, editorial cottagecore aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdUV6yRHmFGiVqdlCODlo7qfhyJShjGoAoi7-crd3eGcNtSpUKemROLTlBQkCqCYiW5kfXV3IlJYdy5b4okp6x7ZjsAWaT3j38lIwziTbZBnE0ZF5y_4pceVuECZJKkRwF8V9TdiIkBIlc-RbCTcfMStiY7_U4Qdo7fMrcPrEePHnzrTPQ5leM2pObKfGSJTNTYQyXXxG6WQovKTF43sRgWx3iWZzfNcP8lxTPguZN"/>
+<div class="absolute top-3 left-3 px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shadow-sm">
+            Aktif • Minggu 2
+          </div>
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md shadow-sm whitespace-nowrap">
+            Hidrasi &amp; Nutrisi
+          </div>
+</div>
+<div class="flex flex-col gap-space-sm px-space-xs flex-1 justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">7 Hari Hidrasi Teratur</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Target minimal 2 liter air mineral setiap hari dengan pengingat lembut pagi &amp; sore.</p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">group</span>
+<strong class="text-on-surface font-semibold">312 peserta</strong>
+</span>
+<span class="font-label-md text-label-md text-primary">57%</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full rounded-full bg-primary transition-all duration-500" style="width: 57%"></div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2: Jalan Pagi 20 Menit -->
+<article class="challenge-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm hover:shadow-md transition-all flex flex-col gap-space-md" data-status="aktif">
+<div class="relative w-full h-44 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A gentle morning walk along a quiet garden pathway lined with lush sage green foliage and soft pink wildflowers, golden hour sunlight filtering through trees, warm nostalgic film photography style, peaceful wellness mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMD8ZPaHVFdtsEbsn_LjzieLOrfrIYOxetzZqC_RuD1S3wO5k43LL1Rvba2gHaNKHVg0GQAUSDgZ4xbhgk7XG00tnFnwF0bcAZbqJ6AG-Ep7hASL59XeG47SSo6sC4VRx7G04VZQKuJqH3eYeyV1U6fQ6Q0gyJ7RwmVAblyCfe5THrsQJXpTy2Ru44X-5N68JAYmdLyfuORtThR0cRUwUDbNM7JXibblY2sDaLkL76"/>
+<div class="absolute top-3 left-3 px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shadow-sm">
+            Aktif • Minggu 1
+          </div>
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md shadow-sm whitespace-nowrap">
+            Gerak Ringan
+          </div>
+</div>
+<div class="flex flex-col gap-space-sm px-space-xs flex-1 justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Jalan Pagi 20 Menit</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Ritual jalan santai di ruang terbuka sebelum pukul 09.00 untuk paparan sinar matahari.</p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">group</span>
+<strong class="text-on-surface font-semibold">428 peserta</strong>
+</span>
+<span class="font-label-md text-label-md text-primary">78%</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full rounded-full bg-primary transition-all duration-500" style="width: 78%"></div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 3: Jurnal Tidur Nyenyak -->
+<article class="challenge-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm hover:shadow-md transition-all flex flex-col gap-space-md" data-status="selesai">
+<div class="relative w-full h-44 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Cozy evening wind-down flatlay featuring an open linen-bound journal, a ceramic cup of chamomile herbal tea, dried lavender sprigs, and soft blush pink cotton bedding in warm candlelight, botanical cottagecore aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXLClMzT7dsuMPkefLq5Xg7xJwsmpO4QVQzhaYzj5NA8Xfg7DTv0MPZicMC5BpTKaw8E1IfDnvS8cEpeQh8kESalNZYBVadMa5HuZwiCSB6pi95sFq61MsCjowDU3mcVPEHu0HE62NyTUHUMr1xh1_VoajHUDDpf__gj-Hm-6qwyS62WnvF77Vxb3rRtxiArAYG0ybOdNnNN6khQ4Q1kjtEwCYvM97Hk7zRqqEkGAz"/>
+<div class="absolute top-3 left-3 px-space-md py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm shadow-sm">
+            Selesai
+          </div>
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md shadow-sm whitespace-nowrap">
+            Istirahat &amp; Pikiran
+          </div>
+</div>
+<div class="flex flex-col gap-space-sm px-space-xs flex-1 justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Jurnal Tidur Nyenyak</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Detoks layar 45 menit sebelum tidur disertai catatan syukur harian.</p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">group</span>
+<strong class="text-on-surface font-semibold">308 peserta</strong>
+</span>
+<span class="font-label-md text-label-md text-primary">92%</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full rounded-full bg-primary-container transition-all duration-500" style="width: 92%"></div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- BAGIAN 2: Log Saldo Denda / Tabungan Sehat & Penerbitan Voucher Kebun Herbal Mitra -->
+<section class="flex flex-col gap-space-lg pt-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter">
+<div class="flex items-center gap-gutter">
+<span class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center">02</span>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Log Saldo Denda / Tabungan Sehat &amp; Voucher Kebun Herbal</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Riwayat klaim voucher pengguna dari saldo komitmen sehat dan status penukaran di mitra.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="relative">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span>
+<input class="bg-surface-container rounded-full pl-9 pr-space-md py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none w-60" id="voucher-search" placeholder="Cari nama atau kode voucher..." type="search"/>
+</div>
+</div>
+</div>
+<!-- Table Container -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-md px-space-lg">Pengguna</th>
+<th class="py-space-md px-space-lg">Sumber Saldo</th>
+<th class="py-space-md px-space-lg">Voucher &amp; Mitra Kebun Herbal</th>
+<th class="py-space-md px-space-lg">Nominal</th>
+<th class="py-space-md px-space-lg">Tanggal Klaim</th>
+<th class="py-space-md px-space-lg">Status Penukaran</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="voucher-table-body">
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md flex items-center justify-center shrink-0">AR</div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface truncate">Aulia Rahma</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@auliarahma</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Tabungan Sehat (Hidrasi)</td>
+<td class="py-space-md px-space-lg">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">HERB-2409-A1</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kebun Herbal Nusantara</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-semibold">Rp 75.000</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">12 Mei 2025</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Ditukar
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center shrink-0">BP</div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface truncate">Bima Pratama</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@bimapratama</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Konversi Denda Komitmen</td>
+<td class="py-space-md px-space-lg">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">HERB-2409-B4</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Taman Teh Organik Bogor</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-semibold">Rp 50.000</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">14 Mei 2025</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                  Menunggu
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center shrink-0">CN</div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface truncate">Citra Ningsih</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@citraningsih</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Tabungan Sehat (Jalan Pagi)</td>
+<td class="py-space-md px-space-lg">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">HERB-2409-C8</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Apotek Botani Sari</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-semibold">Rp 100.000</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">10 Mei 2025</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Ditukar
+                </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md flex items-center justify-center shrink-0">DK</div>
+<div class="flex flex-col min-w-0">
+<span class="font-semibold text-on-surface truncate">Dimas Kusuma</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">@dimaskusuma</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">Konversi Denda Komitmen</td>
+<td class="py-space-md px-space-lg">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">HERB-2408-D2</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kebun Herbal Nusantara</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg font-semibold">Rp 45.000</td>
+<td class="py-space-md px-space-lg text-on-surface-variant">01 Mei 2025</td>
+<td class="py-space-md px-space-lg">
+<span class="inline-flex items-center gap-1 px-space-md py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">event_busy</span>
+                  Kedaluwarsa
+                </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Modal: Buat Tantangan Baru -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-surface/80 backdrop-blur-md p-space-md" id="modal-tantangan">
+<div class="bg-surface-container-lowest rounded-lg shadow-xl w-full max-w-md p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface">Buat Tantangan Baru</h3>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-secondary-fixed hover:text-on-secondary-fixed" onclick="closeModal('modal-tantangan')" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md" id="form-tantangan">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Judul Tantangan</label>
+<input class="bg-surface-container rounded-DEFAULT px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none" id="input-challenge-title" placeholder="Contoh: 7 Hari Tanpa Gula Tambahan" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Kategori Pilar</label>
+<select class="bg-surface-container rounded-DEFAULT px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none" id="input-challenge-pillar">
+<option value="Hidrasi &amp; Nutrisi">Hidrasi &amp; Nutrisi</option>
+<option value="Gerak Ringan">Gerak Ringan</option>
+<option value="Istirahat &amp; Pikiran">Istirahat &amp; Pikiran</option>
+</select>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Deskripsi Singkat</label>
+<textarea class="bg-surface-container rounded-DEFAULT px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none" id="input-challenge-desc" placeholder="Jelaskan target harian untuk peserta..." required="" rows="2"></textarea>
+</div>
+<div class="flex justify-end gap-space-sm pt-space-sm">
+<button class="px-space-lg py-space-sm rounded-full bg-surface-container text-on-surface font-label-md text-label-md" onclick="closeModal('modal-tantangan')" type="button">Batal</button>
+<button class="px-space-lg py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md" type="submit">Simpan Tantangan</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Modal: Terbitkan Voucher Baru -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-surface/80 backdrop-blur-md p-space-md" id="modal-voucher">
+<div class="bg-surface-container-lowest rounded-lg shadow-xl w-full max-w-md p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface">Terbitkan Voucher Kebun Herbal</h3>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-secondary-fixed hover:text-on-secondary-fixed" onclick="closeModal('modal-voucher')" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md" id="form-voucher">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Nama Penerima</label>
+<input class="bg-surface-container rounded-DEFAULT px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none" id="input-voucher-user" placeholder="Contoh: Nadia Larasati" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Mitra Kebun Herbal</label>
+<select class="bg-surface-container rounded-DEFAULT px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none" id="input-voucher-mitra">
+<option value="Kebun Herbal Nusantara">Kebun Herbal Nusantara</option>
+<option value="Taman Teh Organik Bogor">Taman Teh Organik Bogor</option>
+<option value="Apotek Botani Sari">Apotek Botani Sari</option>
+</select>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Nominal Voucher (Rp)</label>
+<input class="bg-surface-container rounded-DEFAULT px-space-md py-space-sm font-body-md text-body-md text-on-surface focus:outline-none" id="input-voucher-amount" min="10000" required="" step="5000" type="number" value="50000"/>
+</div>
+<div class="flex justify-end gap-space-sm pt-space-sm">
+<button class="px-space-lg py-space-sm rounded-full bg-surface-container text-on-surface font-label-md text-label-md" onclick="closeModal('modal-voucher')" type="button">Batal</button>
+<button class="px-space-lg py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md" type="submit">Terbitkan Voucher</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script>
+  function openModal(id) {
+    const el = document.getElementById(id);
+    if (el) {
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+    }
+  }
+
+  function closeModal(id) {
+    const el = document.getElementById(id);
+    if (el) {
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+    }
+  }
+
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+      btn.classList.remove('text-on-surface-variant');
+
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.challenge-card').forEach(card => {
+        if (filter === 'all' || card.dataset.status === filter) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  document.getElementById('voucher-search').addEventListener('input', (e) => {
+    const q = e.target.value.toLowerCase();
+    document.querySelectorAll('#voucher-table-body tr').forEach(row => {
+      row.style.display = row.textContent.toLowerCase().includes(q) ? '' : 'none';
+    });
+  });
+
+  document.getElementById('form-tantangan').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const title = document.getElementById('input-challenge-title').value;
+    const pillar = document.getElementById('input-challenge-pillar').value;
+    const desc = document.getElementById('input-challenge-desc').value;
+
+    const card = document.createElement('article');
+    card.dataset.status = 'aktif';
+    card.className = 'challenge-card bg-surface-container-lowest rounded-lg p-space-md shadow-sm hover:shadow-md transition-all flex flex-col gap-space-md';
+    card.innerHTML = `
+      <div class="relative w-full h-44 rounded-DEFAULT overflow-hidden bg-primary-fixed/40 flex items-center justify-center">
+        <span class="material-symbols-outlined text-[48px] text-primary">spa</span>
+        <div class="absolute top-3 left-3 px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shadow-sm">Aktif &bull; Baru</div>
+        <div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md shadow-sm whitespace-nowrap">${pillar}</div>
+      </div>
+      <div class="flex flex-col gap-space-sm px-space-xs flex-1 justify-between">
+        <div>
+          <h3 class="font-headline-md text-headline-md text-on-surface">${title}</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">${desc}</p>
+        </div>
+        <div class="flex flex-col gap-space-xs pt-space-sm">
+          <div class="flex items-center justify-between font-body-sm text-body-sm">
+            <span class="flex items-center gap-1 text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-primary">group</span><strong class="text-on-surface font-semibold">1 peserta</strong></span>
+            <span class="font-label-md text-label-md text-primary">0%</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden"><div class="h-full rounded-full bg-primary" style="width: 4%"></div></div>
+        </div>
+      </div>
+    `;
+    document.getElementById('challenges-grid').prepend(card);
+    e.target.reset();
+    closeModal('modal-tantangan');
+  });
+
+  document.getElementById('form-voucher').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const user = document.getElementById('input-voucher-user').value;
+    const mitra = document.getElementById('input-voucher-mitra').value;
+    const amount = Number(document.getElementById('input-voucher-amount').value).toLocaleString('id-ID');
+    const initials = user.split(' ').map(n => n[0]).join('').slice(0, 2).toUpperCase();
+    const code = 'HERB-2505-' + Math.floor(10 + Math.random() * 89);
+
+    const row = document.createElement('tr');
+    row.className = 'hover:bg-surface-container-low/60 transition-colors';
+    row.innerHTML = `
+      <td class="py-space-md px-space-lg">
+        <div class="flex items-center gap-space-sm">
+          <div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md flex items-center justify-center shrink-0">${initials}</div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-semibold text-on-surface truncate">${user}</span>
+            <span class="font-body-sm text-body-sm text-on-surface-variant truncate">@${user.toLowerCase().replace(/\s+/g, '')}</span>
+          </div>
+        </div>
+      </td>
+      <td class="py-space-md px-space-lg text-on-surface-variant">Tabungan Sehat (Penerbitan Admin)</td>
+      <td class="py-space-md px-space-lg">
+        <div class="flex flex-col">
+          <span class="font-label-md text-label-md text-primary">${code}</span>
+          <span class="font-body-sm text-body-sm text-on-surface-variant">${mitra}</span>
+        </div>
+      </td>
+      <td class="py-space-md px-space-lg font-semibold">Rp ${amount}</td>
+      <td class="py-space-md px-space-lg text-on-surface-variant">Hari ini</td>
+      <td class="py-space-md px-space-lg">
+        <span class="inline-flex items-center gap-1 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+          <span class="material-symbols-outlined text-[14px]">schedule</span>
+          Menunggu
+        </span>
+      </td>
+    `;
+    document.getElementById('voucher-table-body').prepend(row);
+    e.target.reset();
+    closeModal('modal-voucher');
+  });
+</script></main></div></body></html>

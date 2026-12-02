@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>Harvesting.Health — Portal Coach &amp; Petugas</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed-dim":"#ffb3b5","primary-fixed":"#d9eaa3","secondary":"#8b4c50","tertiary":"#8a4778","surface-bright":"#fbf9f5","on-background":"#1b1c1a","on-primary-fixed":"#161f00","on-tertiary":"#ffffff","surface-container-low":"#f5f3ef","on-tertiary-fixed":"#3a0130","on-primary-fixed-variant":"#3e4c16","tertiary-container":"#c67baf","on-surface-variant":"#46483c","inverse-on-surface":"#f2f0ed","surface-container-high":"#eae8e4","inverse-surface":"#30312e","error-container":"#ffdad6","secondary-container":"#ffafb1","surface-dim":"#dbdad6","outline-variant":"#c6c8b8","on-secondary-fixed":"#380b10","surface":"#fbf9f5","background":"#fbf9f5","on-secondary-container":"#7b3f42","on-tertiary-container":"#4e1442","inverse-primary":"#bdce89","on-tertiary-fixed-variant":"#6e305f","surface-container-highest":"#e4e2de","on-error-container":"#93000a","on-surface":"#1b1c1a","error":"#ba1a1a","on-primary-container":"#253000","on-error":"#ffffff","tertiary-fixed-dim":"#feade4","secondary-fixed":"#ffdada","surface-tint":"#56642b","outline":"#76786b","primary":"#56642b","on-secondary-fixed-variant":"#6f3539","on-primary":"#ffffff","tertiary-fixed":"#ffd7ef","on-secondary":"#ffffff","surface-container":"#efeeea","primary-fixed-dim":"#bdce89","surface-container-lowest":"#ffffff","surface-variant":"#e4e2de","primary-container":"#8a9a5b"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-lg":"1.25rem","space-xl":"2rem","space-md":"0.875rem","margin":"1rem","gutter-md":"1rem","space-xs":"0.25rem","gutter":"0.75rem","margin-md":"1.5rem"},"fontFamily":{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Bodoni Moda"],"label-sm":["Plus Jakarta Sans"],"display-lg":["Bodoni Moda"],"headline-lg":["Bodoni Moda"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"display-mobile":["Bodoni Moda"],"headline-md":["Bodoni Moda"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg":["26px",{"lineHeight":"32px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"display-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-space-xl px-space-lg"><div class="flex flex-col gap-space-xl"><div class="px-space-md flex items-center gap-gutter"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">spa</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-primary tracking-tight">Harvesting.Health</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Portal Petugas</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a aria-current="page" class="flex items-center gap-gutter px-space-md py-space-md rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="ringkasan" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Ringkasan</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="klien-&amp;-konsultasi" href="#"><span class="material-symbols-outlined text-[20px]">diversity_1</span><span>Klien &amp; Konsultasi</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="review-jurnal" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Review Jurnal</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="moderasi-komunitas" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span>Moderasi Komunitas</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="program-&amp;-voucher" href="#"><span class="material-symbols-outlined text-[20px]">local_activity</span><span>Program &amp; Voucher</span></a></nav></div><div class="px-space-md py-space-md rounded-lg bg-surface-container flex items-center gap-gutter"><div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed"><span class="material-symbols-outlined text-[20px]">psychiatry</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate">Coach Nadira</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate">Wellness Specialist</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="w-full h-full px-space-xl flex items-center justify-between gap-gutter-md"><div class="relative w-80"><span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full bg-surface-container rounded-full pl-10 pr-space-md py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none" placeholder="Cari klien, jurnal, atau program..." type="search"/></div><div class="flex items-center gap-gutter-md"><button aria-label="Notifikasi" class="relative w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-xl"><div class="flex flex-col w-full gap-space-xl pb-space-xl">
+<!-- Editorial Greeting & Botanical Header -->
+<section class="relative overflow-hidden rounded-lg bg-surface-container-lowest p-space-xl shadow-sm">
+<div class="absolute -right-12 -top-12 h-56 w-56 rounded-full bg-primary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="absolute right-24 -bottom-16 h-44 w-44 rounded-full bg-secondary-fixed/50 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="flex flex-col gap-space-sm max-w-2xl">
+<div class="flex items-center gap-gutter">
+<span class="inline-flex items-center gap-1.5 rounded-full bg-primary-fixed px-space-md py-1 font-label-sm text-label-sm text-on-primary-fixed uppercase tracking-wider">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+            Klinik Nutrisi &amp; Kebiasaan
+          </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kamis, 15 Mei 2025</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+          Selamat pagi, <span class="text-primary italic">dr. Amanda Sp.GK</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Ritme pendampingan hari ini berjalan hangat. Ada <span class="font-semibold text-secondary">7 antrean konsultasi</span> dan <span class="font-semibold text-primary">14 jurnal makan</span> yang menanti sentuhan arahan Anda.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-gutter">
+<button class="inline-flex items-center gap-2 rounded-full bg-surface-container px-space-lg py-space-md font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-all active:scale-95" onclick="showToast('Membuka ringkasan jadwal praktik hari ini...')" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span>Jadwal Praktik</span>
+</button>
+<button class="inline-flex items-center gap-2 rounded-full bg-primary px-space-lg py-space-md font-label-md text-label-md text-on-primary shadow-sm hover:bg-on-primary-fixed-variant transition-all active:scale-95" onclick="showToast('Menyiapkan catatan evaluasi nutrisi baru...')" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+<span>Catatan Cepat</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 4 Kartu Metrik Utama -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+<!-- Metrik 1: Klien Aktif -->
+<div class="group rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between">
+<div class="w-11 h-11 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">diversity_1</span>
+</div>
+<span class="inline-flex items-center gap-1 rounded-full bg-primary-fixed/60 px-2.5 py-0.5 font-label-sm text-label-sm text-on-primary-fixed">
+          +4 bulan ini
+        </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface">42</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Klien Aktif</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full w-4/5 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- Metrik 2: Antrean Konsultasi -->
+<div class="group rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between">
+<div class="w-11 h-11 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">forum</span>
+</div>
+<span class="inline-flex items-center gap-1 rounded-full bg-secondary-fixed px-2.5 py-0.5 font-label-sm text-label-sm text-on-secondary-fixed">
+          3 prioritas tinggi
+        </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface">7</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Antrean Konsultasi</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full w-3/5 rounded-full bg-secondary"></div>
+</div>
+</div>
+<!-- Metrik 3: Jurnal Perlu Review -->
+<div class="group rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between">
+<div class="w-11 h-11 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+<span class="inline-flex items-center gap-1 rounded-full bg-surface-container px-2.5 py-0.5 font-label-sm text-label-sm text-on-surface-variant">
+          Foto piring &amp; mood
+        </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface">14</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Jurnal Perlu Review</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full w-2/3 rounded-full bg-tertiary"></div>
+</div>
+</div>
+<!-- Metrik 4: Tingkat Konsistensi Rata-rata -->
+<div class="group rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between">
+<div class="w-11 h-11 rounded-full bg-primary-container/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">spa</span>
+</div>
+<svg class="w-11 h-11 -rotate-90 text-primary" viewbox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-opacity="0.15" stroke-width="3.5"></circle>
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-dasharray="94.2" stroke-dashoffset="11.3" stroke-linecap="round" stroke-width="3.5"></circle>
+</svg>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-display-lg text-display-lg text-primary">88%</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Tingkat Konsistensi Rata-rata</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary">+3.2% dibanding pekan lalu</span>
+</div>
+</section>
+<!-- Main Asymmetric Split: Antrean Konsultasi Masuk & Panel Klien Butuh Perhatian -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Antrean Konsultasi Masuk (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter">
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Antrean Konsultasi Masuk</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pesan terbaru dari klien yang membutuhkan arahan nutrisi &amp; kebiasaan.</p>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-full">
+<button class="queue-filter rounded-full px-space-md py-1.5 font-label-sm text-label-sm bg-primary text-on-primary transition-all" data-filter="all" onclick="filterQueue('all', this)" type="button">Semua (7)</button>
+<button class="queue-filter rounded-full px-space-md py-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="tinggi" onclick="filterQueue('tinggi', this)" type="button">Prioritas Tinggi</button>
+<button class="queue-filter rounded-full px-space-md py-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-all" data-filter="sedang" onclick="filterQueue('sedang', this)" type="button">Evaluasi Rutin</button>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-md" id="consultation-list">
+<!-- Item 1 -->
+<div class="queue-item rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" data-priority="tinggi">
+<div class="flex items-start gap-gutter-md min-w-0">
+<img class="w-12 h-12 rounded-full object-cover shrink-0 bg-surface-container" data-alt="Warm natural portrait of a young Indonesian woman in her late 20s wearing a soft cream linen top, gentle smile, soft morning window light, botanical cottagecore aesthetic with warm sage and blush tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOn6cKHZixC5kdvdc2ENdg1PhsYoQJAWxOp4WkZ6QMaKenh0oZyK9es7MwMWNrZSfyUMLJDpKv3Gp2cOhlCloS3FTSoQpBFEKUbTgBlFbxhVgo5lcWp13nxZy7vA4MtgeU0rcU5akJG3p57Jz0WXtlvZxI9a19RbZLpybFjOrXP98CuHS8Q0O-LdoQnyy79TQixP6MLHVuCoKPOELDJWzN3poMA_lWGIf9Euu5rLae"/>
+<div class="flex flex-col gap-space-xs min-w-0">
+<div class="flex flex-wrap items-center gap-gutter">
+<span class="font-headline-md text-headline-md text-on-surface truncate">Nadia Larasati</span>
+<span class="inline-flex items-center gap-1 rounded-full bg-secondary-fixed px-2.5 py-0.5 font-label-sm text-label-sm text-on-secondary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  Prioritas Tinggi
+                </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">12 menit lalu</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+<span class="font-semibold text-on-surface">Topik:</span> Adaptasi puasa intermiten 16:8 — merasa pusing ringan saat jam 11 siang, butuh penyesuaian asupan elektrolit &amp; sahur/sarapan.
+              </p>
+</div>
+</div>
+<button class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-primary px-space-lg py-space-sm font-label-md text-label-md text-on-primary hover:bg-on-primary-fixed-variant transition-all active:scale-95" onclick="showToast('Membuka ruang chat dengan Nadia Larasati...')" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+<span>Buka Chat</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="queue-item rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" data-priority="tinggi">
+<div class="flex items-start gap-gutter-md min-w-0">
+<img class="w-12 h-12 rounded-full object-cover shrink-0 bg-surface-container" data-alt="Warm editorial portrait of an Indonesian man in his early 30s wearing a muted olive casual shirt, soft natural daylight, calm expression, warm cream and sage green background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtJrMTzGdhodfK7u9-nN6F4j741MtBfbQyer2abcojKfWz_Kjocfv4mhltXIFccA_bJXPoOaX8FY_uz6x9cSGe0VuqtgE4JT5jPKsvrypPqH7jHYWe632XvlzXijbKhyEwsMbO8wtSBRcpgXp_Us-SmjdISiikyZCO8lrm0n9OvNszMFkTQjvyz6lExMQ9wTd_AKdNYZaNJZ2TtVZJ51wY5Jf-0htGsbH17-5CJgbQ"/>
+<div class="flex flex-col gap-space-xs min-w-0">
+<div class="flex flex-wrap items-center gap-gutter">
+<span class="font-headline-md text-headline-md text-on-surface truncate">Raka Pratama</span>
+<span class="inline-flex items-center gap-1 rounded-full bg-secondary-fixed px-2.5 py-0.5 font-label-sm text-label-sm text-on-secondary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                  Risiko Kebiasaan
+                </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">28 menit lalu</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+<span class="font-semibold text-on-surface">Topik:</span> Evaluasi piring makan malam — sering tergoda camilan manis setelah lembur, ingin strategi substitusi rendah glikemik.
+              </p>
+</div>
+</div>
+<button class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-primary px-space-lg py-space-sm font-label-md text-label-md text-on-primary hover:bg-on-primary-fixed-variant transition-all active:scale-95" onclick="showToast('Membuka ruang chat dengan Raka Pratama...')" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+<span>Buka Chat</span>
+</button>
+</div>
+<!-- Item 3 -->
+<div class="queue-item rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" data-priority="sedang">
+<div class="flex items-start gap-gutter-md min-w-0">
+<img class="w-12 h-12 rounded-full object-cover shrink-0 bg-surface-container" data-alt="Soft natural portrait of a smiling Indonesian woman wearing a pastel blush cardigan, warm indoor botanical setting with soft sunlight, editorial lifestyle photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGQLHZ6_RlzNMXIFV19UOTnjPGz6UoZ2xvOgODVBpLd4oZKkirneV1zzp4m5W3zOBQZ2eCa9laZOWv_DZJ_Z_mCRBWR6Ofq4wKoh2Ai1JVxLvGyqDUAqvVjUAjayyNNgRYAAgUBscx8sX-KAVWAwdQ1ibukCITrW_3Q8hsjo3s_xEYo_zP265STrd9ZfiMgfqNZQVWCxp3dIbAiucGjh1cJ3yxDc2kCMpo5SERSy1o"/>
+<div class="flex flex-col gap-space-xs min-w-0">
+<div class="flex flex-wrap items-center gap-gutter">
+<span class="font-headline-md text-headline-md text-on-surface truncate">Clarissa Wijaya</span>
+<span class="inline-flex items-center gap-1 rounded-full bg-primary-fixed px-2.5 py-0.5 font-label-sm text-label-sm text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Evaluasi Rutin
+                </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">1 jam lalu</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+<span class="font-semibold text-on-surface">Topik:</span> Evaluasi piring makan siang &amp; kecukupan protein nabati untuk minggu ke-3 program Mindful Eating.
+              </p>
+</div>
+</div>
+<button class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-surface-container px-space-lg py-space-sm font-label-md text-label-md text-primary hover:bg-primary-fixed transition-all active:scale-95" onclick="showToast('Membuka ruang chat dengan Clarissa Wijaya...')" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+<span>Buka Chat</span>
+</button>
+</div>
+<!-- Item 4 -->
+<div class="queue-item rounded-lg bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" data-priority="sedang">
+<div class="flex items-start gap-gutter-md min-w-0">
+<img class="w-12 h-12 rounded-full object-cover shrink-0 bg-surface-container" data-alt="Gentle portrait of a young Indonesian woman with tied-back hair in a warm cream sweater, soft natural lighting, cozy minimalist botanical background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB56AyK5NUUszUA4Groj-YCe_ATHFHg4wSN0ds7jAIP9oBdcltio4eYYWzn9fwawI-sl6p-FW1ZJPNB21grXnB-Xko5dZHzKq8fb40uLqDViE-gTPaD4l_pro8ElOrEf8myOYK-dirE5ULVUEqBCsYsbRWUV3sClmTWel2RlUldkIW4r4C7DdLbeA3fvxUdsRE47zUnt7qCmTZ2lsp2fOmC3p3iD09iVrU4mWf1QruM"/>
+<div class="flex flex-col gap-space-xs min-w-0">
+<div class="flex flex-wrap items-center gap-gutter">
+<span class="font-headline-md text-headline-md text-on-surface truncate">Sinta Maharani</span>
+<span class="inline-flex items-center gap-1 rounded-full bg-primary-fixed px-2.5 py-0.5 font-label-sm text-label-sm text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Evaluasi Rutin
+                </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2 jam lalu</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+<span class="font-semibold text-on-surface">Topik:</span> Penyesuaian porsi serat &amp; hidrasi harian sebelum mulai latihan pilates pagi.
+              </p>
+</div>
+</div>
+<button class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-surface-container px-space-lg py-space-sm font-label-md text-label-md text-primary hover:bg-primary-fixed transition-all active:scale-95" onclick="showToast('Membuka ruang chat dengan Sinta Maharani...')" type="button">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+<span>Buka Chat</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Ringkasan Klien Butuh Perhatian (4 cols) -->
+<aside class="lg:col-span-4 flex flex-col gap-space-lg">
+<div class="rounded-lg bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-gutter">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">notifications_active</span>
+</div>
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface">Butuh Perhatian</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Streak &amp; komitmen klien</span>
+</div>
+</div>
+<span class="rounded-full bg-secondary-fixed px-2.5 py-0.5 font-label-sm text-label-sm text-on-secondary-fixed">3 Klien</span>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<!-- Klien 1 -->
+<div class="rounded-lg bg-surface-container-low p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-gutter">
+<span class="font-label-md text-label-md text-on-surface truncate">Bima Santoso</span>
+<span class="rounded-full bg-secondary-fixed px-2 py-0.5 font-label-sm text-label-sm text-on-secondary-fixed">Streak Terputus</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Belum mencatat jurnal makan selama 3 hari berturut-turut.
+            </p>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-secondary">Konsistensi turun ke 64%</span>
+<button class="rounded-full bg-secondary px-space-md py-1 font-label-sm text-label-sm text-on-secondary hover:bg-on-secondary-fixed-variant transition-all active:scale-95" onclick="showToast('Membuka profil &amp; riwayat Bima Santoso...')" type="button">
+                Tinjau Klien
+              </button>
+</div>
+</div>
+<!-- Klien 2 -->
+<div class="rounded-lg bg-surface-container-low p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-gutter">
+<span class="font-label-md text-label-md text-on-surface truncate">Dewi Anggraini</span>
+<span class="rounded-full bg-error-container px-2 py-0.5 font-label-sm text-label-sm text-on-error-container">Risiko Denda</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Sisa 1 kesempatan check-in sebelum penalti komitmen pekan ini.
+            </p>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-error">Batas waktu: 18:00 WIB</span>
+<button class="rounded-full bg-secondary px-space-md py-1 font-label-sm text-label-sm text-on-secondary hover:bg-on-secondary-fixed-variant transition-all active:scale-95" onclick="showToast('Membuka profil &amp; riwayat Dewi Anggraini...')" type="button">
+                Tinjau Klien
+              </button>
+</div>
+</div>
+<!-- Klien 3 -->
+<div class="rounded-lg bg-surface-container-low p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-gutter">
+<span class="font-label-md text-label-md text-on-surface truncate">Farhanrizky A.</span>
+<span class="rounded-full bg-secondary-fixed px-2 py-0.5 font-label-sm text-label-sm text-on-secondary-fixed">Streak Terputus</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Melewatkan target hidrasi 2L &amp; refleksi tidur malam kemarin.
+            </p>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Konsistensi 72%</span>
+<button class="rounded-full bg-surface-container-high px-space-md py-1 font-label-sm text-label-sm text-on-surface hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all active:scale-95" onclick="showToast('Membuka profil &amp; riwayat Farhanrizky A...')" type="button">
+                Tinjau Klien
+              </button>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</section>
+<!-- Toast Feedback Container -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 rounded-full bg-inverse-surface px-space-lg py-space-md text-inverse-on-surface shadow-lg transition-all" id="toast-banner">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed">spa</span>
+<span class="font-label-md text-label-md" id="toast-message"></span>
+</div>
+</div>
+<script>
+  function filterQueue(priority, btn) {
+    const buttons = document.querySelectorAll('.queue-filter');
+    buttons.forEach(b => {
+      b.classList.remove('bg-primary', 'text-on-primary');
+      b.classList.add('text-on-surface-variant');
+    });
+    btn.classList.add('bg-primary', 'text-on-primary');
+    btn.classList.remove('text-on-surface-variant');
+
+    const items = document.querySelectorAll('.queue-item');
+    items.forEach(item => {
+      if (priority === 'all' || item.getAttribute('data-priority') === priority) {
+        item.classList.remove('hidden');
+      } else {
+        item.classList.add('hidden');
+      }
+    });
+  }
+
+  let toastTimeout;
+  function showToast(message) {
+    const banner = document.getElementById('toast-banner');
+    const msgEl = document.getElementById('toast-message');
+    msgEl.textContent = message;
+    banner.classList.remove('hidden');
+    banner.classList.add('flex');
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+      banner.classList.add('hidden');
+      banner.classList.remove('flex');
+    }, 3000);
+  }
+</script></main></div></body></html>

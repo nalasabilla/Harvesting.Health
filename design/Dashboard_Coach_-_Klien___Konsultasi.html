@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>Harvesting.Health — Portal Coach &amp; Petugas</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed-dim":"#ffb3b5","primary-fixed":"#d9eaa3","secondary":"#8b4c50","tertiary":"#8a4778","surface-bright":"#fbf9f5","on-background":"#1b1c1a","on-primary-fixed":"#161f00","on-tertiary":"#ffffff","surface-container-low":"#f5f3ef","on-tertiary-fixed":"#3a0130","on-primary-fixed-variant":"#3e4c16","tertiary-container":"#c67baf","on-surface-variant":"#46483c","inverse-on-surface":"#f2f0ed","surface-container-high":"#eae8e4","inverse-surface":"#30312e","error-container":"#ffdad6","secondary-container":"#ffafb1","surface-dim":"#dbdad6","outline-variant":"#c6c8b8","on-secondary-fixed":"#380b10","surface":"#fbf9f5","background":"#fbf9f5","on-secondary-container":"#7b3f42","on-tertiary-container":"#4e1442","inverse-primary":"#bdce89","on-tertiary-fixed-variant":"#6e305f","surface-container-highest":"#e4e2de","on-error-container":"#93000a","on-surface":"#1b1c1a","error":"#ba1a1a","on-primary-container":"#253000","on-error":"#ffffff","tertiary-fixed-dim":"#feade4","secondary-fixed":"#ffdada","surface-tint":"#56642b","outline":"#76786b","primary":"#56642b","on-secondary-fixed-variant":"#6f3539","on-primary":"#ffffff","tertiary-fixed":"#ffd7ef","on-secondary":"#ffffff","surface-container":"#efeeea","primary-fixed-dim":"#bdce89","surface-container-lowest":"#ffffff","surface-variant":"#e4e2de","primary-container":"#8a9a5b"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-lg":"1.25rem","space-xl":"2rem","space-md":"0.875rem","margin":"1rem","gutter-md":"1rem","space-xs":"0.25rem","gutter":"0.75rem","margin-md":"1.5rem"},"fontFamily":{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Bodoni Moda"],"label-sm":["Plus Jakarta Sans"],"display-lg":["Bodoni Moda"],"headline-lg":["Bodoni Moda"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"display-mobile":["Bodoni Moda"],"headline-md":["Bodoni Moda"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg":["26px",{"lineHeight":"32px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"display-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-space-xl px-space-lg"><div class="flex flex-col gap-space-xl"><div class="px-space-md flex items-center gap-gutter"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">spa</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-primary tracking-tight">Harvesting.Health</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Portal Petugas</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="ringkasan" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Ringkasan</span></a><a aria-current="page" class="flex items-center gap-gutter px-space-md py-space-md rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="klien-&amp;-konsultasi" href="#"><span class="material-symbols-outlined text-[20px]">diversity_1</span><span>Klien &amp; Konsultasi</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="review-jurnal" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Review Jurnal</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="moderasi-komunitas" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span>Moderasi Komunitas</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="program-&amp;-voucher" href="#"><span class="material-symbols-outlined text-[20px]">local_activity</span><span>Program &amp; Voucher</span></a></nav></div><div class="px-space-md py-space-md rounded-lg bg-surface-container flex items-center gap-gutter"><div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed"><span class="material-symbols-outlined text-[20px]">psychiatry</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate">Coach Nadira</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate">Wellness Specialist</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="w-full h-full px-space-xl flex items-center justify-between gap-gutter-md"><div class="relative w-80"><span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full bg-surface-container rounded-full pl-10 pr-space-md py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none" placeholder="Cari klien, jurnal, atau program..." type="search"/></div><div class="flex items-center gap-gutter-md"><button aria-label="Notifikasi" class="relative w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-xl"><div class="flex flex-col w-full">
+<div class="flex flex-wrap items-end justify-between gap-gutter-md pb-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">Inspektor Kebiasaan &amp; Metrik</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Klien &amp; Konsultasi</h1>
+</div>
+<div class="flex items-center gap-gutter">
+<div class="px-space-md py-space-sm rounded-full bg-surface-container-low flex items-center gap-space-sm shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-on-surface">18 Klien Aktif</span>
+</div>
+<div class="px-space-md py-space-sm rounded-full bg-secondary-fixed flex items-center gap-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-on-secondary-fixed">chat_bubble</span>
+<span class="font-label-md text-label-md text-on-secondary-fixed">3 Konsultasi Menunggu</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-start">
+<section class="lg:col-span-4 bg-surface-container-low rounded-lg p-space-lg flex flex-col gap-space-md">
+<div class="relative">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full bg-surface-container-lowest rounded-full pl-10 pr-space-md py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none shadow-sm" id="client-search" placeholder="Cari nama atau @handle..." type="search"/>
+</div>
+<div class="flex flex-wrap gap-space-xs" id="filter-pills">
+<button class="filter-btn px-space-md py-space-xs rounded-full font-label-md text-label-md bg-primary text-on-primary transition-all" data-filter="all" type="button">Semua</button>
+<button class="filter-btn px-space-md py-space-xs rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all" data-filter="risk" type="button">Risiko Denda</button>
+<button class="filter-btn px-space-md py-space-xs rounded-full font-label-md text-label-md bg-surface-container-lowest text-on-surface-variant hover:bg-primary-fixed hover:text-on-primary-fixed transition-all" data-filter="consult" type="button">Konsultasi Aktif</button>
+</div>
+<div class="flex flex-col gap-space-sm" id="client-list">
+<button class="client-card w-full text-left p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex items-center gap-gutter transition-all" data-client="citra" data-status="consult" type="button">
+<img class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="Warm sunlit portrait of a young Indonesian woman in a cozy linen apron holding a ceramic matcha cup in a botanical home kitchen, soft cream and olive green cottagecore aesthetic, gentle natural morning light, editorial film grain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPW6P8oSr1ISajRcUs6HqjLfwDUvSH4z_4ChKBEUDw6bKeAXgzdIEQnj32GCO3plcoHj3Q61h_xv6w3fUj3IxsfpQ5GQPTazSv3ScmaICA9QlaCDXeHxYqZ-poHhNtC8Gc9VYML-Gcu6TVPzxA2uLwe_D4lHUpHTJZv890z1B5cb4wPSFfV5xE52V_fD_qubCgTWK0K3uNDuBuVXy3FRx71FF33qoc1Fd_0W_Z7j22"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface truncate">@citra.botanica</span>
+<span class="px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm shrink-0">21 Hari</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Citra Ayu • Konsultasi Aktif</span>
+</div>
+</button>
+<button class="client-card w-full text-left p-space-md rounded-lg bg-transparent hover:bg-surface-container-lowest/70 flex items-center gap-gutter transition-all" data-client="bima" data-status="risk" type="button">
+<img class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="Candid lifestyle portrait of a mindful young Indonesian man wearing an olive cotton shirt resting after a morning walk in a leafy tropical garden, warm cream sunlight, soft botanical cottagecore tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChwP7-axPoxX1aA4VMgfuo_q5PdCWRQQEoth0NRCfHAIq03JSrnlJdOe8xe4p75cB9sYVSyoHIOdqPwR-r2r1JDIARYKwqiMqS5xwSCl7lxsZMP08Gch2RRmfFx3L7A9GyxaGh0xqNLJUm60Q6B6PD_Nsau8ChTlfSgq7IzSYLpj7jVXC_V7JbKBjUP5Ga4Chm03B35kaYDxUu6tRG9WrLEVUB4HWgPxwIRDKxiGY0"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface truncate">@bima.senja</span>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shrink-0">Risiko Denda</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Bima Pratama • Streak 4 Hari</span>
+</div>
+</button>
+<button class="client-card w-full text-left p-space-md rounded-lg bg-transparent hover:bg-surface-container-lowest/70 flex items-center gap-gutter transition-all" data-client="nina" data-status="consult" type="button">
+<img class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="Soft editorial portrait of a smiling young woman journaling with pressed flowers and herbal tea on a wooden desk, warm oatmeal cream and dusty rose palette, cozy natural window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtF5XgbT5cgUmdHB8DCE3MG6BUUqcg12GJfz0lIXEPsy4CrBLIrU1p4tbhBJMjAqKI1VnClh6IEvZmCS0CoeLHKTYmX5SEywYUBz7cWr93zJMVJ69ZF6RSA--hTjjMuDIIopavXwh6xNpCHwdpyYNG3q5_-ze46omf2U6WNWGlb2ms0Q1L02poJ51iUKGOej6O4MXy6VTXGwYQfFsYiOknykgUosw8c4fz4EnvnImW"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface truncate">@nina.kelana</span>
+<span class="px-space-sm py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm shrink-0">14 Hari</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Nina Kusuma • Konsultasi Aktif</span>
+</div>
+</button>
+<button class="client-card w-full text-left p-space-md rounded-lg bg-transparent hover:bg-surface-container-lowest/70 flex items-center gap-gutter transition-all" data-client="raka" data-status="risk" type="button">
+<img class="w-12 h-12 rounded-full object-cover shrink-0" data-alt="Relaxed portrait of a young man in a cream knit sweater holding a glass bottle of infused water with mint leaves, warm sunlight filtering through indoor plants, gentle botanical lifestyle photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi3I-_rfMsMIJTydV0O2Ju4NJ9XqyYDVH3ET7eXC16ENHVVIXMPxF-05Ni2xsXXTyfsNyXnkYtK1edUJ4sXl_k1J-8ui5FhBlMMDyGqG2L222xSRdM9fNlFKnc9r1LLnECxtLT8U5Gamnp7fz4GHcxufUsjS_vph-v8uCmFD8DpCuY1sSUlpsMBSwrrMrohjd_6vJOQtHm9-2tPNrHpwm6bnIZxi5MreZj2Pf2mTX6"/>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface truncate">@raka.teduh</span>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shrink-0">Risiko Denda</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Raka Wijaya • Streak 2 Hari</span>
+</div>
+</button>
+</div>
+</section>
+<section class="lg:col-span-8 flex flex-col gap-gutter-md">
+<div class="bg-surface-container-low rounded-lg p-space-xl relative overflow-hidden">
+<div class="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-primary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col md:flex-row md:items-center justify-between gap-space-lg">
+<div class="flex items-center gap-space-md">
+<img class="w-16 h-16 rounded-full object-cover shadow-sm shrink-0" data-alt="Warm sunlit portrait of a young Indonesian woman in a cozy linen apron holding a ceramic matcha cup in a botanical home kitchen, soft cream and olive green cottagecore aesthetic, gentle natural morning light, editorial film grain" id="detail-avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8JJWVsEB-0QLTfzOjIS0WmqLRzTMN6C4VtvU-5wwu_naMgEOarw5NZ7uNmDsTEMQ6OG3DWL4RwDVFp8YE51QI-hVKJpCD_RqFGsfsJRqUYxQ79WxeoVV0qi0162TBhxY1jfLsrx7K78WqxoH1Wmw3a4layM9zrlFCWz7-TmOg-dS1KEufTMLggLTT2GULv4I0DMA3z9ZMMB7rhC24OjR1Sys5wjXNgqbCmTWIaY7X"/>
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<h2 class="font-headline-md text-headline-md text-on-surface" id="detail-handle">@citra.botanica</h2>
+<span class="px-space-md py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm" id="detail-badge">Konsultasi Aktif</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="detail-subtitle">Citra Ayu • Program Gentle Rituals • Bergabung 6 Minggu lalu</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-gutter">
+<div class="px-space-md py-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Streak</span>
+<span class="font-headline-md text-headline-md text-primary" id="detail-streak">21 Hari</span>
+</div>
+<div class="px-space-md py-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tabungan Sehat</span>
+<span class="font-headline-md text-headline-md text-on-surface" id="detail-savings">Rp 350.000</span>
+</div>
+<div class="px-space-md py-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Denda</span>
+<span class="font-headline-md text-headline-md text-secondary" id="detail-penalty">Rp 0</span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter">
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</span>
+<span class="font-label-sm text-label-sm text-primary">Real-time</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface" id="metric-diet">100%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pola Makan</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-primary transition-all duration-500" id="bar-diet" style="width: 100%"></div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">directions_walk</span>
+</span>
+<span class="font-label-sm text-label-sm text-secondary">Real-time</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface" id="metric-exercise">86%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Olahraga</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-secondary transition-all duration-500" id="bar-exercise" style="width: 86%"></div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[18px]">bedtime</span>
+</span>
+<span class="font-label-sm text-label-sm text-tertiary">Rata-rata</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface" id="metric-sleep">7.8 Jam</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tidur</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-tertiary transition-all duration-500" id="bar-sleep" style="width: 92%"></div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-9 h-9 rounded-full bg-primary-container/30 flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-[18px]">water_drop</span>
+</span>
+<span class="font-label-sm text-label-sm text-primary">Target 2.0L</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface" id="metric-water">2.0L</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Air Putih</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full rounded-full bg-primary-container transition-all duration-500" id="bar-water" style="width: 100%"></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-gutter">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Konsistensi 7 Hari Terakhir</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Grafik Tren Mingguan</h3>
+</div>
+<span class="px-space-md py-space-xs rounded-full bg-surface-container-lowest font-label-md text-label-md text-primary shadow-sm">Rata-rata 94%</span>
+</div>
+<div class="w-full pt-space-sm">
+<svg aria-label="Grafik tren mingguan kebiasaan klien" class="w-full h-36 overflow-visible" viewbox="0 0 560 140">
+<defs>
+<lineargradient id="trendFill" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="currentColor" stop-opacity="0.22"></stop>
+<stop offset="100%" stop-color="currentColor" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<g class="text-primary">
+<path d="M 30 95 L 110 72 L 190 78 L 270 46 L 350 52 L 430 30 L 510 24 L 510 120 L 30 120 Z" fill="url(#trendFill)"></path>
+<path d="M 30 95 L 110 72 L 190 78 L 270 46 L 350 52 L 430 30 L 510 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<circle cx="30" cy="95" fill="currentColor" r="4.5"></circle>
+<circle cx="110" cy="72" fill="currentColor" r="4.5"></circle>
+<circle cx="190" cy="78" fill="currentColor" r="4.5"></circle>
+<circle cx="270" cy="46" fill="currentColor" r="4.5"></circle>
+<circle cx="350" cy="52" fill="currentColor" r="4.5"></circle>
+<circle cx="430" cy="30" fill="currentColor" r="4.5"></circle>
+<circle cx="510" cy="24" fill="currentColor" r="5.5"></circle>
+</g>
+<g class="text-on-surface-variant font-label-sm text-label-sm" fill="currentColor" text-anchor="middle">
+<text x="30" y="136">Sen</text>
+<text x="110" y="136">Sel</text>
+<text x="190" y="136">Rab</text>
+<text x="270" y="136">Kam</text>
+<text x="350" y="136">Jum</text>
+<text x="430" y="136">Sab</text>
+<text x="510" y="136">Min</text>
+</g>
+</svg>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Konsultasi Langsung</h3>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Terakhir aktif 5 menit lalu</span>
+</div>
+<div class="flex flex-col gap-space-sm max-h-60 overflow-y-auto pr-space-xs" id="chat-messages">
+<div class="self-start max-w-[80%] bg-surface-container-lowest rounded-lg rounded-tl-sm p-space-md shadow-sm flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-secondary">@citra.botanica • 09:14</span>
+<p class="font-body-md text-body-md text-on-surface">Pagi Coach Nadira! Minggu ini aku berhasil jaga makan &amp; minum 2L tiap hari, tapi olahraga sore agak mepet jam kerja. Ada saran gerakan 15 menit yang ringan?</p>
+</div>
+<div class="self-end max-w-[80%] bg-primary text-on-primary rounded-lg rounded-tr-sm p-space-md shadow-sm flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary-fixed">Coach Nadira • 09:18</span>
+<p class="font-body-md text-body-md">Keren banget streak 21 harinya, Citra! Coba sesi mobility flow atau jalan santai 15 menit setelah makan siang ya.</p>
+</div>
+</div>
+<form class="flex items-center gap-gutter pt-space-xs" id="chat-form">
+<input class="flex-1 bg-surface-container-lowest rounded-full px-space-lg py-space-md font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none shadow-sm" id="chat-input" placeholder="Tulis balasan atau saran ritual untuk klien..." type="text"/>
+<button class="px-space-xl py-space-md rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center gap-space-xs hover:bg-primary-container hover:text-on-primary-container active:scale-95 transition-all shadow-sm" type="submit">
+<span>Kirim</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</div>
+</section>
+</div>
+</div>
+<script>
+  (function () {
+    const clientsData = {
+      citra: {
+        handle: "@citra.botanica",
+        badge: "Konsultasi Aktif",
+        subtitle: "Citra Ayu \u2022 Program Gentle Rituals \u2022 Bergabung 6 Minggu lalu",
+        streak: "21 Hari",
+        savings: "Rp 350.000",
+        penalty: "Rp 0",
+        diet: "100%",
+        exercise: "86%",
+        sleep: "7.8 Jam",
+        water: "2.0L",
+        bars: { diet: "100%", exercise: "86%", sleep: "92%", water: "100%" }
+      },
+      bima: {
+        handle: "@bima.senja",
+        badge: "Risiko Denda",
+        subtitle: "Bima Pratama \u2022 Program Morning Walk \u2022 Bergabung 3 Minggu lalu",
+        streak: "4 Hari",
+        savings: "Rp 120.000",
+        penalty: "Rp 25.000",
+        diet: "72%",
+        exercise: "55%",
+        sleep: "6.2 Jam",
+        water: "1.4L",
+        bars: { diet: "72%", exercise: "55%", sleep: "70%", water: "70%" }
+      },
+      nina: {
+        handle: "@nina.kelana",
+        badge: "Konsultasi Aktif",
+        subtitle: "Nina Kusuma \u2022 Program Mindful Tea \u2022 Bergabung 4 Minggu lalu",
+        streak: "14 Hari",
+        savings: "Rp 240.000",
+        penalty: "Rp 0",
+        diet: "92%",
+        exercise: "80%",
+        sleep: "7.5 Jam",
+        water: "1.8L",
+        bars: { diet: "92%", exercise: "80%", sleep: "88%", water: "90%" }
+      },
+      raka: {
+        handle: "@raka.teduh",
+        badge: "Risiko Denda",
+        subtitle: "Raka Wijaya \u2022 Program Hydration First \u2022 Bergabung 2 Minggu lalu",
+        streak: "2 Hari",
+        savings: "Rp 80.000",
+        penalty: "Rp 15.000",
+        diet: "65%",
+        exercise: "48%",
+        sleep: "6.0 Jam",
+        water: "1.1L",
+        bars: { diet: "65%", exercise: "48%", sleep: "65%", water: "55%" }
+      }
+    };
+
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const clientCards = document.querySelectorAll(".client-card");
+    const searchInput = document.getElementById("client-search");
+    let activeFilter = "all";
+
+    function applyFilters() {
+      const q = (searchInput.value || "").toLowerCase();
+      clientCards.forEach((card) => {
+        const status = card.dataset.status;
+        const text = card.innerText.toLowerCase();
+        const matchFilter = activeFilter === "all" || status === activeFilter;
+        const matchSearch = text.includes(q);
+        card.style.display = matchFilter && matchSearch ? "flex" : "none";
+      });
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeFilter = btn.dataset.filter;
+        filterBtns.forEach((b) => {
+          b.classList.remove("bg-primary", "text-on-primary");
+          b.classList.add("bg-surface-container-lowest", "text-on-surface-variant");
+        });
+        btn.classList.add("bg-primary", "text-on-primary");
+        btn.classList.remove("bg-surface-container-lowest", "text-on-surface-variant");
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener("input", applyFilters);
+
+    clientCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        clientCards.forEach((c) => {
+          c.classList.remove("bg-surface-container-lowest", "shadow-sm");
+          c.classList.add("bg-transparent");
+        });
+        card.classList.add("bg-surface-container-lowest", "shadow-sm");
+        card.classList.remove("bg-transparent");
+
+        const data = clientsData[card.dataset.client];
+        if (!data) return;
+        document.getElementById("detail-handle").textContent = data.handle;
+        document.getElementById("detail-badge").textContent = data.badge;
+        document.getElementById("detail-subtitle").textContent = data.subtitle;
+        document.getElementById("detail-streak").textContent = data.streak;
+        document.getElementById("detail-savings").textContent = data.savings;
+        document.getElementById("detail-penalty").textContent = data.penalty;
+        document.getElementById("metric-diet").textContent = data.diet;
+        document.getElementById("metric-exercise").textContent = data.exercise;
+        document.getElementById("metric-sleep").textContent = data.sleep;
+        document.getElementById("metric-water").textContent = data.water;
+        document.getElementById("bar-diet").style.width = data.bars.diet;
+        document.getElementById("bar-exercise").style.width = data.bars.exercise;
+        document.getElementById("bar-sleep").style.width = data.bars.sleep;
+        document.getElementById("bar-water").style.width = data.bars.water;
+      });
+    });
+
+    const chatForm = document.getElementById("chat-form");
+    const chatInput = document.getElementById("chat-input");
+    const chatMessages = document.getElementById("chat-messages");
+
+    chatForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const msg = chatInput.value.trim();
+      if (!msg) return;
+      const bubble = document.createElement("div");
+      bubble.className = "self-end max-w-[80%] bg-primary text-on-primary rounded-lg rounded-tr-sm p-space-md shadow-sm flex flex-col gap-space-xs";
+      bubble.innerHTML = `<span class="font-label-sm text-label-sm text-primary-fixed">Coach Nadira &bull; Baru saja</span><p class="font-body-md text-body-md"></p>`;
+      bubble.querySelector("p").textContent = msg;
+      chatMessages.appendChild(bubble);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+      chatInput.value = "";
+    });
+  })();
+</script></main></div></body></html>

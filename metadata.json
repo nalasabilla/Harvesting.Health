@@ -1,0 +1,6 @@
+{
+  "name": "Harvesting.Health",
+  "description": "Platform pelacakan gaya hidup sehat dengan komitmen finansial mandiri, gamifikasi Health Bar & Streak, analitik kesehatan, dan komunitas bernuansa musim gugur.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

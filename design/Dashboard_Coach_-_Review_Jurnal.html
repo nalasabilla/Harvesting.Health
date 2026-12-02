@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>Harvesting.Health — Portal Coach &amp; Petugas</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed-dim":"#ffb3b5","primary-fixed":"#d9eaa3","secondary":"#8b4c50","tertiary":"#8a4778","surface-bright":"#fbf9f5","on-background":"#1b1c1a","on-primary-fixed":"#161f00","on-tertiary":"#ffffff","surface-container-low":"#f5f3ef","on-tertiary-fixed":"#3a0130","on-primary-fixed-variant":"#3e4c16","tertiary-container":"#c67baf","on-surface-variant":"#46483c","inverse-on-surface":"#f2f0ed","surface-container-high":"#eae8e4","inverse-surface":"#30312e","error-container":"#ffdad6","secondary-container":"#ffafb1","surface-dim":"#dbdad6","outline-variant":"#c6c8b8","on-secondary-fixed":"#380b10","surface":"#fbf9f5","background":"#fbf9f5","on-secondary-container":"#7b3f42","on-tertiary-container":"#4e1442","inverse-primary":"#bdce89","on-tertiary-fixed-variant":"#6e305f","surface-container-highest":"#e4e2de","on-error-container":"#93000a","on-surface":"#1b1c1a","error":"#ba1a1a","on-primary-container":"#253000","on-error":"#ffffff","tertiary-fixed-dim":"#feade4","secondary-fixed":"#ffdada","surface-tint":"#56642b","outline":"#76786b","primary":"#56642b","on-secondary-fixed-variant":"#6f3539","on-primary":"#ffffff","tertiary-fixed":"#ffd7ef","on-secondary":"#ffffff","surface-container":"#efeeea","primary-fixed-dim":"#bdce89","surface-container-lowest":"#ffffff","surface-variant":"#e4e2de","primary-container":"#8a9a5b"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","space-lg":"1.25rem","space-xl":"2rem","space-md":"0.875rem","margin":"1rem","gutter-md":"1rem","space-xs":"0.25rem","gutter":"0.75rem","margin-md":"1.5rem"},"fontFamily":{"label-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Bodoni Moda"],"label-sm":["Plus Jakarta Sans"],"display-lg":["Bodoni Moda"],"headline-lg":["Bodoni Moda"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"display-mobile":["Bodoni Moda"],"headline-md":["Bodoni Moda"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg":["26px",{"lineHeight":"32px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"display-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["20px",{"lineHeight":"26px","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-space-xl px-space-lg"><div class="flex flex-col gap-space-xl"><div class="px-space-md flex items-center gap-gutter"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">spa</span></div><div class="flex flex-col"><span class="font-headline-md text-headline-md text-primary tracking-tight">Harvesting.Health</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Portal Petugas</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="ringkasan" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Ringkasan</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="klien-&amp;-konsultasi" href="#"><span class="material-symbols-outlined text-[20px]">diversity_1</span><span>Klien &amp; Konsultasi</span></a><a aria-current="page" class="flex items-center gap-gutter px-space-md py-space-md rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="review-jurnal" href="#"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Review Jurnal</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="moderasi-komunitas" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span>Moderasi Komunitas</span></a><a class="flex items-center gap-gutter px-space-md py-space-md rounded-full font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="program-&amp;-voucher" href="#"><span class="material-symbols-outlined text-[20px]">local_activity</span><span>Program &amp; Voucher</span></a></nav></div><div class="px-space-md py-space-md rounded-lg bg-surface-container flex items-center gap-gutter"><div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed"><span class="material-symbols-outlined text-[20px]">psychiatry</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate">Coach Nadira</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate">Wellness Specialist</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="w-full h-full px-space-xl flex items-center justify-between gap-gutter-md"><div class="relative w-80"><span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full bg-surface-container rounded-full pl-10 pr-space-md py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none" placeholder="Cari klien, jurnal, atau program..." type="search"/></div><div class="flex items-center gap-gutter-md"><button aria-label="Notifikasi" class="relative w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-secondary-container hover:text-on-secondary-container transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-secondary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-xl"><div class="flex flex-col w-full gap-space-xl pb-space-xl">
+<!-- Editorial Top Strip & Summary -->
+<section class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg pt-space-md">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="flex items-center gap-gutter">
+<span class="px-space-md py-space-xs rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm uppercase tracking-wider">Kurasi Harian</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">• 14 Mei 2025</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Ruang Review Jurnal &amp; Apresiasi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Tinjau potret piring makan, ritual herbal, dan catatan kebugaran klien dengan sentuhan personal.</p>
+</div>
+<!-- Mini Botanical Progress & Stats -->
+<div class="flex items-center gap-space-lg bg-surface-container-low px-space-lg py-space-md rounded-lg shadow-sm">
+<div class="relative w-12 h-12 flex items-center justify-center shrink-0">
+<svg class="w-12 h-12 -rotate-90 text-primary" fill="none" viewbox="0 0 48 48">
+<circle cx="24" cy="24" r="20" stroke="currentColor" stroke-opacity="0.18" stroke-width="4"></circle>
+<circle cx="24" cy="24" r="20" stroke="currentColor" stroke-dasharray="125.6" stroke-dashoffset="31.4" stroke-linecap="round" stroke-width="4"></circle>
+</svg>
+<span class="absolute font-label-md text-label-md text-primary">75%</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface" id="review-counter">3 Menunggu Review</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">12 jurnal telah diapresiasi minggu ini</span>
+</div>
+</div>
+</section>
+<!-- Filter Kategori Ribbon -->
+<section class="flex flex-wrap items-center justify-between gap-gutter-md">
+<div aria-label="Filter Kategori Jurnal" class="flex flex-wrap items-center gap-gutter" id="filter-ribbon" role="tablist">
+<button class="filter-btn px-space-lg py-space-sm rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all active:scale-95" data-filter="all" type="button">
+        Semua Jurnal (4)
+      </button>
+<button class="filter-btn px-space-lg py-space-sm rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-95" data-filter="menunggu" type="button">
+        Menunggu Review
+      </button>
+<button class="filter-btn px-space-lg py-space-sm rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-95" data-filter="diapresiasi" type="button">
+        Sudah Diapresiasi
+      </button>
+<button class="filter-btn px-space-lg py-space-sm rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-95" data-filter="koreksi" type="button">
+        Perlu Koreksi
+      </button>
+</div>
+<div class="flex items-center gap-gutter text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">eco</span>
+<span>Urutan: Terbaru masuk</span>
+</div>
+</section>
+<!-- Grid Kartu Jurnal Polaroid Botani -->
+<section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-xl items-start" id="polaroid-grid">
+<!-- Card 1: @dimas.boga (Menunggu Review) -->
+<article class="journal-card group bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col gap-space-md" data-status="menunggu">
+<!-- Polaroid Photo Frame -->
+<div class="relative bg-surface-container-low p-space-sm rounded-lg overflow-hidden">
+<div class="relative w-full h-64 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Overhead flat-lay photograph of a wholesome Indonesian botanical lunch bowl on a warm linen tablecloth, featuring brown rice, grilled tempeh with turmeric glaze, steamed moringa leaves, and sliced avocado, bathed in soft morning sunlight, cottagecore editorial food photography with warm cream and olive green tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9PlO3CCaT0Yaga5d1XijFbyl0cMV0HILsi0ecsdcGu0Eqw-9xxNkqIQyEaAjXXTTgICziJqRWMxNca5wuRv5h1CPHKzXmBsgkNX41r5BpHQ3kUI5-Tbu1j7BvoMkdvv1Ms9MWO8W3LRK8XTgqFLuD3p_iu1p6uw73qVw21yumgCyFE2QYavcJ7TwQzzPPRs6YHe3ZZARctt0Sue-DTZLHut8e7aLIWvG0VSHl9BPC"/>
+<!-- Pillar Stamp Badge -->
+<div class="absolute top-3 left-3 px-space-md py-space-xs rounded-full bg-primary-fixed/95 text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1 shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">nutrition</span>
+<span>Pilar Nutrisi</span>
+</div>
+<!-- Status Pill -->
+<div class="status-badge absolute bottom-3 right-3 px-space-md py-space-xs rounded-full bg-surface/90 text-on-surface font-label-sm text-label-sm shadow-sm backdrop-blur-sm">
+            Menunggu Review
+          </div>
+</div>
+</div>
+<!-- Client Identity & Timestamp -->
+<div class="flex items-center justify-between gap-gutter">
+<div class="flex items-center gap-gutter min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-label-md text-label-md shrink-0">DB</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-headline-md text-on-surface truncate">@dimas.boga</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hari ini, 12:40 WIB</span>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm shrink-0">Piring Siang</span>
+</div>
+<!-- Client Daily Note -->
+<p class="font-body-md text-body-md text-on-surface-variant bg-surface-container-low p-space-md rounded-DEFAULT italic">
+        “Mencoba porsi seimbang pakai nasi merah, tempe panggang kunyit, dan sayur kelor. Rasanya lebih ringan di perut.”
+      </p>
+<!-- Coach Quick Feedback Input -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">edit_note</span>
+<span>Catatan Coach</span>
+</label>
+<textarea class="feedback-input w-full bg-surface-container rounded-DEFAULT p-space-md font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none resize-none" placeholder="Tulis apresiasi, koreksi piring makan, atau rekomendasi herbal..." rows="2"></textarea>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-gutter pt-space-xs">
+<button class="send-feedback-btn flex-1 min-w-[130px] px-space-md py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:opacity-95 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Kirim Feedback</span>
+</button>
+<button class="badge-btn px-space-md py-space-sm rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-secondary-container hover:text-on-secondary-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">workspace_premium</span>
+<span>Beri Lencana Apresiasi</span>
+</button>
+</div>
+<div class="feedback-toast hidden text-body-sm font-body-sm text-primary bg-primary-fixed/60 px-space-md py-space-xs rounded-full text-center"></div>
+</div>
+</article>
+<!-- Card 2: @anisa.herbal (Sudah Diapresiasi) -->
+<article class="journal-card group bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col gap-space-md" data-status="diapresiasi">
+<div class="relative bg-surface-container-low p-space-sm rounded-lg overflow-hidden">
+<div class="relative w-full h-64 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cozy cottagecore still life of a ceramic teacup filled with golden chamomile and ginger herbal infusion, surrounded by fresh mint leaves, dried hibiscus petals, and a linen journal on a rustic wooden table in warm afternoon light, soft botanical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8ZoTbQhr9En3KB-dJ1gImKWPNKr4ev1AuqZaoKc2ThzMLUEC62jdbX3FNXTbcholUP9e-DVN1SM56Elf16-cpz8CnRA9qzXZACVk901EstSdu8ZagiLFsOM-OwQ6scdhusQlOFIvbD_vMzKGTl8isK7MBwuRhLuyMmEsRgc_pKT-VbxXuvlPWnwqnRqe7RZyPRZSN5MzwXmuRgW9G93YszTpLNJCJy8PaFeIUCC3F"/>
+<div class="absolute top-3 left-3 px-space-md py-space-xs rounded-full bg-tertiary-fixed/95 text-on-tertiary-fixed font-label-sm text-label-sm flex items-center gap-1 shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">spa</span>
+<span>Pilar Istirahat</span>
+</div>
+<div class="status-badge absolute bottom-3 right-3 px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Sudah Diapresiasi</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-gutter">
+<div class="flex items-center gap-gutter min-w-0">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-label-md text-label-md shrink-0">AH</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-headline-md text-on-surface truncate">@anisa.herbal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hari ini, 09:15 WIB</span>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm shrink-0">Ritual Pagi</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant bg-surface-container-low p-space-md rounded-DEFAULT italic">
+        “Seduhan jahe hangat plus bunga telang dan kamomil sebelum mulai kerja. Tidur semalam juga jauh lebih nyenyak.”
+      </p>
+<!-- Existing Coach Note Preview -->
+<div class="bg-primary-fixed/40 p-space-md rounded-DEFAULT flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-primary-fixed-variant uppercase tracking-wider">Feedback Terkirim</span>
+<p class="font-body-sm text-body-sm text-on-surface">Kombinasi kamomil dan jahe sangat baik untuk menenangkan sistem saraf pagi ini. Pertahankan ritual ini!</p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<textarea class="feedback-input w-full bg-surface-container rounded-DEFAULT p-space-md font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none resize-none" placeholder="Tambahkan catatan lanjutan atau rekomendasi herbal..." rows="2"></textarea>
+<div class="flex flex-wrap items-center gap-gutter pt-space-xs">
+<button class="send-feedback-btn flex-1 min-w-[130px] px-space-md py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:opacity-95 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Kirim Feedback</span>
+</button>
+<button class="badge-btn px-space-md py-space-sm rounded-full bg-secondary text-on-secondary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span>Lencana Diberikan</span>
+</button>
+</div>
+<div class="feedback-toast hidden text-body-sm font-body-sm text-primary bg-primary-fixed/60 px-space-md py-space-xs rounded-full text-center"></div>
+</div>
+</article>
+<!-- Card 3: @reza_alam (Perlu Koreksi) -->
+<article class="journal-card group bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col gap-space-md" data-status="koreksi">
+<div class="relative bg-surface-container-low p-space-sm rounded-lg overflow-hidden">
+<div class="relative w-full h-64 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Morning outdoor stretching and mindful walking session on a dewy green park path surrounded by lush tropical ferns and golden hour sunlight, calm wellness lifestyle photography in warm olive and cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl444kdGlJPMpCjhQ7D6qg3FQAag7Cxy5ghguKTWvFr79tUQC7CdsY3nGSpMNUWOtnBO3YbxTPEy1o0AmzUSQGYqsCDBGKkEO4KoneHrsgfWbss_FN3Ae2lNfuw82EV9KO1Yrj_l9_UkykkbwKVTr9fELXZY0UdpHGRC7LgY5GAkmMmQkLgI7EOByuSdRlNJPmE25wrmoFZ81nHCuyVxx8En4HWYEJXajlX3gugnzi"/>
+<div class="absolute top-3 left-3 px-space-md py-space-xs rounded-full bg-secondary-fixed/95 text-on-secondary-fixed font-label-sm text-label-sm flex items-center gap-1 shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">directions_walk</span>
+<span>Pilar Kebugaran</span>
+</div>
+<div class="status-badge absolute bottom-3 right-3 px-space-md py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm shadow-sm">
+            Perlu Koreksi
+          </div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-gutter">
+<div class="flex items-center gap-gutter min-w-0">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-label-md text-label-md shrink-0">RA</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-headline-md text-on-surface truncate">@reza_alam</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kemarin, 18:20 WIB</span>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm shrink-0">Gerak Sore</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant bg-surface-container-low p-space-md rounded-DEFAULT italic">
+        “Jalan kaki cepat 45 menit, tapi setelahnya langsung makan gorengan dan minum es teh manis karena lapar.”
+      </p>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">healing</span>
+<span>Koreksi &amp; Rekomendasi Herbal</span>
+</label>
+<textarea class="feedback-input w-full bg-surface-container rounded-DEFAULT p-space-md font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none resize-none" placeholder="Berikan saran pengganti camilan pasca-olahraga atau seduhan herbal..." rows="2"></textarea>
+<div class="flex flex-wrap items-center gap-gutter pt-space-xs">
+<button class="send-feedback-btn flex-1 min-w-[130px] px-space-md py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:opacity-95 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Kirim Feedback</span>
+</button>
+<button class="badge-btn px-space-md py-space-sm rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-secondary-container hover:text-on-secondary-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">workspace_premium</span>
+<span>Beri Lencana Apresiasi</span>
+</button>
+</div>
+<div class="feedback-toast hidden text-body-sm font-body-sm text-primary bg-primary-fixed/60 px-space-md py-space-xs rounded-full text-center"></div>
+</div>
+</article>
+<!-- Card 4: @dimas.boga (Menunggu Review - Camilan Sore) -->
+<article class="journal-card group bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-all duration-300 flex flex-col gap-space-md" data-status="menunggu">
+<div class="relative bg-surface-container-low p-space-sm rounded-lg overflow-hidden">
+<div class="relative w-full h-64 rounded-DEFAULT overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal wooden bowl of fresh papaya, dragon fruit, and chia seeds topped with toasted coconut flakes on a soft cream linen cloth, natural daylight, serene botanical cottagecore food photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATmd5vis43lAjiae1kv9nYgw2wiVlVIbRsC2lErf5nkS0w269rKeTxdkHLzcG0_T_CEzZfLziXXGeTcXtMcpaIiUKOtzmnyZzQKJPh8-rFLAnRl2J3OSqZOiWX1plbL3yoiR7mAZHN7HDf6PpNa5fzn7OCcGZ0blwtB13bHS6cRLYuxW1CYzT4ckfkV-lHBb8TF2SXxEx1qxNNcnf22kGhK-Ib23JPaBqxp3fQNnmc"/>
+<div class="absolute top-3 left-3 px-space-md py-space-xs rounded-full bg-primary-fixed/95 text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1 shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">nutrition</span>
+<span>Pilar Nutrisi</span>
+</div>
+<div class="status-badge absolute bottom-3 right-3 px-space-md py-space-xs rounded-full bg-surface/90 text-on-surface font-label-sm text-label-sm shadow-sm backdrop-blur-sm">
+            Menunggu Review
+          </div>
+</div>
+</div>
+<div class="flex items-center justify-between gap-gutter">
+<div class="flex items-center gap-gutter min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-label-md text-label-md shrink-0">DB</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-headline-md text-on-surface truncate">@dimas.boga</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kemarin, 16:05 WIB</span>
+</div>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm shrink-0">Camilan Sore</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant bg-surface-container-low p-space-md rounded-DEFAULT italic">
+        “Ganti camilan sore dari kue manis ke pepaya, buah naga, dan taburan biji chia.”
+      </p>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">edit_note</span>
+<span>Catatan Coach</span>
+</label>
+<textarea class="feedback-input w-full bg-surface-container rounded-DEFAULT p-space-md font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none resize-none" placeholder="Tulis apresiasi, koreksi piring makan, atau rekomendasi herbal..." rows="2"></textarea>
+<div class="flex flex-wrap items-center gap-gutter pt-space-xs">
+<button class="send-feedback-btn flex-1 min-w-[130px] px-space-md py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:opacity-95 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">send</span>
+<span>Kirim Feedback</span>
+</button>
+<button class="badge-btn px-space-md py-space-sm rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-secondary-container hover:text-on-secondary-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">workspace_premium</span>
+<span>Beri Lencana Apresiasi</span>
+</button>
+</div>
+<div class="feedback-toast hidden text-body-sm font-body-sm text-primary bg-primary-fixed/60 px-space-md py-space-xs rounded-full text-center"></div>
+</div>
+</article>
+</section>
+</div>
+<script>
+  (function () {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.journal-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        btn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+
+        cards.forEach((card) => {
+          const status = card.getAttribute('data-status');
+          if (filter === 'all' || status === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    document.querySelectorAll('.send-feedback-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.journal-card');
+        const input = card.querySelector('.feedback-input');
+        const toast = card.querySelector('.feedback-toast');
+        const text = input.value.trim();
+
+        if (!text) {
+          toast.textContent = 'Tuliskan catatan feedback terlebih dahulu.';
+          toast.classList.remove('hidden');
+          return;
+        }
+
+        toast.textContent = 'Feedback berhasil dikirim ke feed klien!';
+        toast.classList.remove('hidden');
+        input.value = '';
+
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 3000);
+      });
+    });
+
+    document.querySelectorAll('.badge-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.journal-card');
+        const statusBadge = card.querySelector('.status-badge');
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const label = btn.querySelector('span:last-child');
+
+        btn.classList.remove('bg-secondary-fixed', 'text-on-secondary-fixed');
+        btn.classList.add('bg-secondary', 'text-on-secondary');
+        icon.style.fontVariationSettings = "'FILL' 1";
+        label.textContent = 'Lencana Diberikan';
+
+        card.setAttribute('data-status', 'diapresiasi');
+        if (statusBadge) {
+          statusBadge.className = 'status-badge absolute bottom-3 right-3 px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm flex items-center gap-1 shadow-sm';
+          statusBadge.innerHTML = '<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: \'FILL\' 1;">verified</span><span>Sudah Diapresiasi</span>';
+        }
+      });
+    });
+  })();
+</script></main></div></body></html>
